@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emon-protfolio</title>
+    <link rel="stylesheet" href="style.css">
+     <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    
+  <style>
+    .glass { background: rgba(255,255,255,0.2); backdrop-filter: blur(12px); }
+    .hero-gradient { background: linear-gradient(135deg, #ff512f, #dd2476, #1e3a8a, #f59e0b); background-size: 300% 300%; animation: gradientMove 10s ease infinite; }
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-pink-100 via-orange-100 to-blue-100 text-gray-900 antialiased font-sans">
+
+  <!-- NAV -->
+  <header class="fixed top-0 left-0 right-0 z-40 glass border-b border-white/30 shadow-lg">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+      <a class="text-2xl font-extrabold tracking-wider text-red-600 drop-shadow">Emon<span class="text-orange-500">.</span></a>
+      
+      <!-- Mobile Menu -->
+      <div class="md:hidden">
+        <button id="menuBtn" class="text-white text-3xl">☰</button>
+      </div>
+
+      <div id="menu" class="hidden md:flex gap-6 items-center text-gray-800">
+        <a href="#about" class="hover:text-red-500 transition">About</a>
+        <a href="#skills" class="hover:text-blue-600 transition">Skills</a>
+        <a href="#projects" class="hover:text-orange-500 transition">Projects</a>
+        <a href="#contact" class="px-4 py-2 rounded-md bg-gradient-to-r from-red-500 to-orange-400 text-white font-medium hover:opacity-90 transition">Contact</a>
+      </div>
+    </nav>
+
+    <!-- Mobile dropdown -->
+    <div id="mobileMenu" class="hidden md:hidden flex flex-col bg-white/80 backdrop-blur p-4 gap-3 text-gray-800">
+      <a href="#about" class="hover:text-red-500">About</a>
+      <a href="#skills" class="hover:text-blue-500">Skills</a>
+      <a href="#projects" class="hover:text-orange-500">Projects</a>
+      <a href="#contact" class="px-4 py-2 bg-gradient-to-r from-red-500 to-orange-400 text-white rounded-md">Contact</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="pt-28 hero-gradient text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 items-center">
+
+        <!-- PROFILE -->
+        <div class="flex justify-center md:justify-start">
+          <div class="glass rounded-2xl border border-white/30 p-6 w-72 text-center shadow-xl hover:scale-105 transition">
+            <div class="w-36 h-36 mx-auto rounded-full overflow-hidden border-4 border-white shadow-lg">
+              <img src="Emon image.png.jpg" class="w-full h-full object-cover">
+            </div>
+            <h1 class="mt-5 text-2xl font-bold text-yellow-200">Md. Shahabul Islam Emon</h1>
+            <p class="mt-2 text-sm text-gray-100">Diploma Engineer · Frontend Developer</p>
+            <div class="mt-4 flex justify-center gap-3">
+              <a href="#projects" class="px-4 py-2 rounded-md bg-blue-500 text-white hover:bg-blue-400 transition">See work</a>
+              <a href="#contact" class="px-4 py-2 rounded-md border border-white hover:bg-white hover:text-pink-600 transition">Hire me</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- INTRO TEXT -->
+        <div class="md:col-span-2 text-center md:text-left px-2">
+          <p class="text-yellow-300 font-medium uppercase tracking-wider">Hello — I’m</p>
+          <h2 class="mt-2 text-4xl sm:text-5xl font-extrabold leading-tight drop-shadow-lg">
+            Frontend developer creating colorful web experiences.
+          </h2>
+          <p class="mt-4 max-w-2xl text-gray-100 mx-auto md:mx-0">
+            I build modern, responsive, and vibrant interfaces using 
+            <span class="text-yellow-200 font-semibold">HTML</span>, 
+            <span class="text-orange-300 font-semibold">Tailwind CSS</span> &
+            <span class="text-blue-200 font-semibold">React</span>.
+          </p>
+
+          <div class="mt-6 flex flex-col sm:flex-row gap-3 justify-center md:justify-start">
+            <a href="#projects" class="px-5 py-3 bg-gradient-to-r from-pink-500 to-red-500 text-white rounded-md font-semibold">View Projects</a>
+            <a href="#contact" class="px-5 py-3 border border-yellow-200 text-yellow-200 rounded-md hover:bg-yellow-200 hover:text-pink-700 transition">Download CV</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-20 space-y-20">
+
+    <!-- ABOUT -->
+    <section id="about" class="grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h3 class="text-3xl font-bold text-red-600">About me</h3>
+        <p class="mt-4 text-gray-700 leading-relaxed">
+          I’m a passionate frontend developer and diploma engineer. I love crafting responsive, vibrant and clean UI using HTML, Tailwind CSS & React.
+        </p>
+
+        <ul class="mt-4 grid grid-cols-2 gap-3 text-gray-700">
+          <li>💻 HTML, CSS, Tailwind</li>
+          <li>⚛️ React (Basic)</li>
+          <li>📱 Responsive Design</li>
+          <li>🎨 UI/UX Design</li>
+        </ul>
+      </div>
+
+      <div class="rounded-xl overflow-hidden shadow-xl border-4 border-pink-300 hover:scale-105 transition">
+        <img src="134037170658241013.jpg" class="w-full h-full object-cover">
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h3 class="text-3xl font-bold text-blue-600">Skills</h3>
+      <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <div class="p-6 rounded-xl bg-gradient-to-br from-red-100 to-pink-200 shadow-md hover:scale-105 transition">
+          <h4 class="font-semibold text-red-600 text-lg">Frontend</h4>
+          <p class="mt-2 text-sm text-gray-700">HTML, markup, responsive layouts</p>
+        </div>
+
+        <div class="p-6 rounded-xl bg-gradient-to-br from-blue-100 to-indigo-200 shadow-md hover:scale-105 transition">
+          <h4 class="font-semibold text-blue-700 text-lg">Styling</h4>
+          <p class="mt-2 text-sm text-gray-700">Tailwind CSS</p>
+        </div>
+
+        <div class="p-6 rounded-xl bg-gradient-to-br from-yellow-100 to-orange-200 shadow-md hover:scale-105 transition">
+          <h4 class="font-semibold text-orange-700 text-lg">Frameworks</h4>
+          <p class="mt-2 text-sm text-gray-700">React Basics</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h3 class="text-3xl font-bold text-pink-600">Projects</h3>
+      <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="rounded-2xl overflow-hidden shadow-lg bg-white hover:scale-105 transition">
+          <img src="student-849822_1280.jpg" class="w-full h-40 object-cover">
+          <div class="p-4">
+            <h4 class="font-semibold text-orange-500">Portfolio Landing</h4>
+          </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden shadow-lg bg-white hover:scale-105 transition">
+          <img src="coding-924920_1280.jpg" class="w-full h-40 object-cover">
+          <div class="p-4">
+            <h4 class="font-semibold text-blue-500">Restaurant UI</h4>
+          </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden shadow-lg bg-white hover:scale-105 transition">
+          <img src="mohammad-rahmani-oXlXu2qukGE-unsplash.jpg" class="w-full h-40 object-cover">
+          <div class="p-4">
+            <h4 class="font-semibold text-red-500">Dashboard Concept</h4>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h3 class="text-3xl font-bold text-red-600">Contact</h3>
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+
+        <div class="p-6 rounded-2xl bg-gradient-to-br from-pink-100 to-red-100 shadow-lg">
+          <h4 class="font-semibold text-red-600">Get in touch</h4>
+          <p class="mt-2 text-sm text-gray-700">
+            Email: <strong>mdshahabulislamemon@gmail.com</strong>
+          </p>
+          <p class="mt-1 text-sm text-gray-700">
+            Phone: <strong>+88 01759-407666</strong>
+          </p>
+        </div>
+
+        <form class="p-6 rounded-2xl bg-gradient-to-br from-orange-100 to-yellow-100 shadow-lg">
+          <label class="block text-sm text-gray-700">Name</label>
+          <input class="mt-2 w-full rounded-md p-2 bg-white border border-gray-300 focus:border-red-500">
+
+          <label class="block mt-4 text-sm text-gray-700">Message</label>
+          <textarea rows="4" class="mt-2 w-full rounded-md p-3 bg-white border border-gray-300 focus:border-orange-500"></textarea>
+
+          <button class="mt-4 px-4 py-2 rounded-md bg-gradient-to-r from-pink-500 to-red-500 text-white font-semibold">Send</button>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="py-6 text-center text-gray-600 bg-gradient-to-r from-red-100 via-orange-100 to-yellow-100">
+    © <span id="year"></span> Md. Shahabul Islam Emon — Designed with ❤️ using Tailwind CSS
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+
+
+
+
+    
+</body>
+</html>
